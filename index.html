@@ -20,6 +20,10 @@ main{background:radial-gradient(ellipse at 50% 40%,#171717 0%,#101010 48%,#10101
 .rows{border-top:1px solid #353535}.row{border-bottom:1px solid #353535}.row .row-end{color:#969693}.row:hover span:first-child{color:#d0a2a3}.end{background:transparent;min-height:58vh}.end:before{background:radial-gradient(ellipse at 50% 55%,rgba(78,34,34,.32) 0%,transparent 53%);inset:-25%;opacity:.55}.end .section-label .num{color:#c47c7f}.end .mail{border-color:#777}.end-footer{border-top:1px solid #393939;color:#999}
 @media(max-width:850px){.hero-shade{background:linear-gradient(0deg,#101010 0%,rgba(16,16,16,.54) 18%,rgba(0,0,0,.22) 55%,rgba(0,0,0,.09)),linear-gradient(90deg,rgba(0,0,0,.35),transparent)}.about,.interests{padding-top:46px;padding-bottom:68px;gap:22px}.index{padding:0 0 17px}.piece{min-height:0;padding-top:35vh}.piece-image{inset:0 0 auto;width:100%;height:62vh}.piece-image img{object-position:center 42%}.piece-image:after{background:linear-gradient(0deg,#101010 0%,transparent 40%),linear-gradient(180deg,#101010 0%,transparent 20%)}.piece:after{background:linear-gradient(0deg,#101010 14%,rgba(16,16,16,.7) 41%,transparent 67%)}.piece-content{position:relative;width:100%;min-height:0;margin:0;padding:40px 26px 92px;gap:38px}.piece-content h2{font-size:clamp(54px,12vw,86px)}.caption{bottom:auto;top:7%;left:26px}.interests{padding-top:25px}.end{min-height:50vh}}
 @media(max-width:480px){.piece-content{padding-left:18px;padding-right:18px}.caption{left:18px}.hero-footer{bottom:22px}.end-inner{padding-top:45px}}
+
+/* Comfortable line spacing, particularly on narrow mobile screens. */
+.about h2,.piece-content h2,.interests h2,.end h2{line-height:1.10;letter-spacing:-.035em}
+@media(max-width:850px){.about h2,.piece-content h2,.interests h2,.end h2{line-height:1.16;letter-spacing:-.025em}.about .body,.piece-content p{line-height:1.68}.row span:first-child{line-height:1.18}}
 </style></head>
 <body>
 <div class="progress" aria-hidden="true"></div>
